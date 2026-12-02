@@ -36,7 +36,7 @@ The application follows a layered architecture:
 1. Clone the repository:
 
    ```bash
-   git clone [YOUR_REPOSITORY_URL](https://github.com/pratiksha-bawaskar/Employee_Management_System)
+git clone https://github.com/pratiksha-bawaskar/Employee_Management_System.git
    ```
 
 2. Open the project in IntelliJ IDEA or Eclipse.
